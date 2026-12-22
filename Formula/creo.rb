@@ -1,8 +1,8 @@
 class Creo < Formula
   desc "Menu bar app to find and resume Claude Code and Codex sessions"
   homepage "https://github.com/RaazKetan/creo"
-  url "https://github.com/RaazKetan/creo/archive/refs/tags/v1.13.0.tar.gz"
-  sha256 "a6ae2a2c733f06c0a9893df82477f2d7e7a4c6b8805a0e134b3a8af933884ba5"
+  url "https://github.com/RaazKetan/creo/archive/refs/tags/v1.14.0.tar.gz"
+  sha256 "1b5001ac2c56f6074c5fd642fd8209907f3311ab18c65fa4e89f8caa7e2d052c"
   license "MIT"
   head "https://github.com/RaazKetan/creo.git", branch: "main"
 

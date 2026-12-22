@@ -1,6 +1,6 @@
 cask "creo" do
-  version "1.13.0"
-  sha256 "0004c91f15a31bc7f08ff55df4b7dffd81dfaf879c3a897d3c6e22efabdb8920"
+  version "1.14.0"
+  sha256 "85ed1d016a4a9b304ebb3d2e1ebc644802e19f0ff10eb82fb08499354cf37aea"
 
   url "https://github.com/RaazKetan/creo/releases/download/v#{version}/Creo.app.zip"
   name "Creo"
